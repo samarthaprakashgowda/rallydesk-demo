@@ -16,7 +16,7 @@ export const INITIAL_TENANTS = {
     coaches: [
       {
         id: 'c-rohan',
-        name: 'Rohan Verma',
+        name: 'Ranjith Kupli',
         phone: '+91 98450 11223',
         specialty: 'Singles & Footwork',
         branchIds: ['br-jmh', 'br-ind'],
@@ -24,7 +24,7 @@ export const INITIAL_TENANTS = {
       },
       {
         id: 'c-priya',
-        name: 'Priya Nair',
+        name: 'Gowtham',
         phone: '+91 98450 44556',
         specialty: 'Doubles Strategy & Dinking',
         branchIds: ['br-ind', 'br-wfd'],
@@ -32,7 +32,7 @@ export const INITIAL_TENANTS = {
       },
       {
         id: 'c-karthik',
-        name: 'Karthik Rao',
+        name: 'Kavya',
         phone: '+91 98450 77889',
         specialty: 'DUPR Match Prep',
         branchIds: ['br-jmh'],

@@ -170,7 +170,7 @@ export default function CustomerView({
               Level Up Your Dink, Drive &amp; Third-Shot Drop
             </h2>
             <p className="text-xs sm:text-sm text-slate-400">
-              {tenant.branches.length} Locations · Live Anti-Cheat Check-In · +2 Week Carry-Forward
+              {tenant.branches.length} Locations · Geo Check-In · +2 Week Carry-Forward
               Grace Buffer
             </p>
           </div>
@@ -464,7 +464,7 @@ export default function CustomerView({
             Level Up Your Dink, Drive &amp; Third-Shot Drop
           </h2>
           <p className="text-xs sm:text-sm text-slate-400">
-            {tenant.branches.length} Locations · Live Anti-Cheat Check-In · +2 Week Carry-Forward
+            {tenant.branches.length} Locations · Geo Check-In · +2 Week Carry-Forward
             Grace Buffer
           </p>
         </div>
